@@ -51,7 +51,7 @@ export default function globalCostTracker(pi: any) {
       return;
     }
     lunaUnavailableNotified = false;
-    if (await ctx.setModel(luna) && ctx.hasUI) ctx.ui.notify(`Daily cost exceeded ${limitText()}; switched this session to Luna.`, "warning");
+    if (await pi.setModel(luna) && ctx.hasUI) ctx.ui.notify(`Daily cost exceeded ${limitText()}; switched this session to Luna.`, "warning");
   }
   async function saveDailySpendLimit(limit: number) {
     config.dailySpendLimitUsd = limit;
