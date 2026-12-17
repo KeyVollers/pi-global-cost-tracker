@@ -8,6 +8,8 @@ Today:$0.000 | Week:$0.000 | Month:$0.000
 
 It uses Pi's `ctx.ui.setStatus("global-cost-tracker", ...)`, so Pi's native footer and other extension status entries remain intact.
 
+When the locally recorded calendar-day total is greater than the configured USD daily limit (default **$10.00**), it switches the current session to `viento-cui/gpt-5.6-luna`. It checks at session start, after each turn, and on the reconciliation timer. It only switches to Luna, never switches back automatically, and does not change Pi's configured default model.
+
 ## Privacy
 
 This repository contains only extension source, tests, documentation, and a sample configuration. It contains **no prompts, responses, session transcripts, spending history, credentials, API keys, or local cache**.
@@ -49,6 +51,7 @@ Supported settings:
 - `refreshIntervalMs` (clamped to 10–300 seconds)
 - `currency`
 - `decimalPlaces` (0–6)
+- `dailySpendLimitUsd` — non-negative USD threshold for automatic Luna switching (default `10`; switches only when today is greater than the limit)
 - `weekStartsOn` — currently must be `"monday"`
 
 ## Commands
@@ -59,6 +62,8 @@ Supported settings:
 - `/cost session` — current persisted-session cost and today's global total
 - `/cost refresh` — reload configuration and local pricing, then refresh
 - `/cost help` — command help
+- `/costlimit` — show the current daily USD limit for automatic Luna switching
+- `/costlimit 5` — persistently set that limit to $5.00; `$5` and `1,500` are also accepted
 
 ## Accounting behavior
 

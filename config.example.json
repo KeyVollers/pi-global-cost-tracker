@@ -6,5 +6,6 @@
   "refreshIntervalMs": 15000,
   "weekStartsOn": "monday",
   "currency": "USD",
-  "decimalPlaces": 3
+  "decimalPlaces": 3,
+  "dailySpendLimitUsd": 10
 }
