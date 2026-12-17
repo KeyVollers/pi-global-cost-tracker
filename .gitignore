@@ -1,0 +1,20 @@
+# Local extension preferences (use config.example.json as a starting point)
+/config.json
+
+# Pi session and tracker data — never commit personal usage history
+/cache/
+/sessions/
+*.jsonl
+
+# Credentials and machine-specific settings
+.env
+.env.*
+*.local.*
+
+# Dependencies, logs, and editor/OS files
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

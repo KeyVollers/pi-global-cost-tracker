@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "showToday": true,
+  "showWeek": true,
+  "showMonth": true,
+  "refreshIntervalMs": 15000,
+  "weekStartsOn": "monday",
+  "currency": "USD",
+  "decimalPlaces": 3
+}
